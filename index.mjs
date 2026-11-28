@@ -8,9 +8,12 @@ const assets = [
   ["site.html", "index.html"],
   ["terminal.css", "terminal.css"],
   ["terminal.js", "terminal.js"],
+  ["fonts/OperatorCode-Regular.ttf", "fonts/OperatorCode-Regular.ttf"],
+  ["fonts/OperatorMono-Bold.otf", "fonts/OperatorMono-Bold.otf"],
 ];
 
 await mkdir(outputDirectory, { recursive: true });
+await mkdir(join(outputDirectory, "fonts"), { recursive: true });
 await Promise.all(
   assets.map(([source, destination]) =>
     copyFile(join(projectRoot, source), join(outputDirectory, destination)),
