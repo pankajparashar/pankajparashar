@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#161513" />
+    <meta name="description" content="Pankaj Parashar — designer, developer, and writer in Mumbai. Explore selected projects and get in touch through an interactive terminal portfolio." />
+    <title>Pankaj Parashar — Terminal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./terminal.css" />
+    <script src="./terminal.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="#top" aria-label="Pankaj Parashar home">
+          <span class="wordmark-mark" aria-hidden="true">p<span>.</span></span>
+          <span class="wordmark-name">pankaj<span class="wordmark-muted">parashar</span></span>
+        </a>
+        <div class="topbar-center" aria-label="Current workspace">
+          <span class="breadcrumb-muted">~/portfolio</span><span class="breadcrumb-slash">/</span><span>home</span>
+        </div>
+        <a class="topbar-link" href="mailto:parashar.p.pankaj@gmail.com"><span class="topbar-link-dot" aria-hidden="true"></span> available for good ideas</a>
+      </header>
+
+      <section class="workspace" id="top" aria-label="Interactive portfolio terminal">
+        <aside class="sidebar" aria-label="Portfolio navigation">
+          <div class="sidebar-section">
+            <div class="sidebar-label"><span class="sidebar-chevron" aria-hidden="true">⌄</span> EXPLORER</div>
+            <div class="workspace-name"><span class="folder-icon" aria-hidden="true">▸</span> pankaj.parashar</div>
+            <nav class="file-list" aria-label="Portfolio files">
+              <button class="file-item is-active" type="button" data-command="about"><span class="file-icon file-icon-orange" aria-hidden="true">◈</span> about.md</button>
+              <button class="file-item" type="button" data-command="projects"><span class="file-icon file-icon-blue" aria-hidden="true">◫</span> projects.json</button>
+              <button class="file-item" type="button" data-command="contact"><span class="file-icon file-icon-green" aria-hidden="true">@</span> contact.txt</button>
+            </nav>
+          </div>
+
+          <div class="sidebar-section commands-section">
+            <div class="sidebar-label"><span class="sidebar-chevron" aria-hidden="true">⌄</span> SHORTCUTS</div>
+            <button class="shortcut" type="button" data-command="help"><span class="shortcut-key">?</span><span>show help</span><span class="shortcut-arrow" aria-hidden="true">↗</span></button>
+            <button class="shortcut" type="button" data-command="projects"><span class="shortcut-key">⌘</span><span>view projects</span><span class="shortcut-arrow" aria-hidden="true">↗</span></button>
+            <button class="shortcut" type="button" data-command="contact"><span class="shortcut-key">↗</span><span>say hello</span><span class="shortcut-arrow" aria-hidden="true">↗</span></button>
+          </div>
+
+          <div class="sidebar-bottom">
+            <div class="profile-chip"><div class="avatar" aria-hidden="true">P</div><div><span class="profile-name">Pankaj Parashar</span><span class="profile-role">Designer · Developer · Writer</span></div></div>
+            <div class="sidebar-location"><span class="location-dot" aria-hidden="true"></span> Mumbai, India <span class="location-time">IST</span></div>
+          </div>
+        </aside>
+
+        <div class="terminal-panel">
+          <div class="terminal-tabs" aria-label="Open terminal tab">
+            <div class="terminal-tab"><span class="tab-prompt" aria-hidden="true">›_</span><span>welcome</span><span class="tab-close" aria-hidden="true">×</span></div>
+            <div class="terminal-tab-spacer"></div>
+            <div class="terminal-session"><span class="session-dot" aria-hidden="true"></span> interactive session</div>
+          </div>
+
+          <div class="terminal-body">
+            <div class="terminal-meta"><span>zsh</span><span class="meta-separator">·</span><span>~/portfolio</span><span class="meta-right">SESSION 001</span></div>
+            <div class="terminal-output" id="terminal-output" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Terminal output">
+              <div class="welcome-output">
+                <div class="output-prompt"><span class="prompt-symbol">❯</span><span class="prompt-command">./welcome.sh</span></div>
+                <div class="welcome-content">
+                  <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SPACE ON THE INTERNET <span class="eyebrow-line"></span></div>
+                  <h1>Hey, I&apos;m <span class="name-highlight">Pankaj.</span></h1>
+                  <p class="intro-copy">I&apos;m a designer, developer, and writer from Mumbai.<br class="desktop-break" /> I make thoughtful things for the web and write about how they work.</p>
+                  <div class="welcome-divider"><span></span><span class="divider-star">✳</span><span></span></div>
+                  <div class="welcome-bottom"><span class="welcome-note">Pick a file or try a command below.</span><span class="welcome-coordinates">19°04&apos; N · 72°52&apos; E</span></div>
+                </div>
+              </div>
+              <div class="initial-hint"><span class="hint-arrow">↳</span> Start with <button type="button" class="inline-command" data-command="projects">projects</button>, <button type="button" class="inline-command" data-command="about">about</button>, or type <code>help</code>.</div>
+            </div>
+
+            <form class="command-form" id="command-form" autocomplete="off">
+              <label class="sr-only" for="command-input">Enter a terminal command</label>
+              <span class="command-prefix" aria-hidden="true">❯</span>
+              <input id="command-input" name="command" type="text" spellcheck="false" autocapitalize="off" placeholder="Type a command…" aria-describedby="command-help" />
+              <span class="input-cursor" aria-hidden="true"></span>
+              <button class="run-button" type="submit"><span>run</span><kbd>↵</kbd></button>
+            </form>
+            <div class="terminal-footer" id="command-help"><span><kbd>↑</kbd> <kbd>↓</kbd> history</span><span class="footer-separator">·</span><span><kbd>⌘</kbd><kbd>K</kbd> clear</span><span class="footer-spacer"></span><span class="footer-engine"><span class="engine-dot"></span> powered by curiosity</span></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="page-footer"><span>© <span id="year">2026</span> Pankaj Parashar</span><span class="footer-made">made with care <span aria-hidden="true">↗</span></span><div class="footer-socials"><a href="https://twitter.com/pankajparashar" target="_blank" rel="noreferrer">twitter</a><span>·</span><a href="https://github.com/pankajparashar" target="_blank" rel="noreferrer">github</a><span>·</span><a href="https://pankajparashar.com" target="_blank" rel="noreferrer">website</a></div></footer>
+    </main>
+  </body>
+</html>
