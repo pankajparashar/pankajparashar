@@ -8,6 +8,7 @@ const assets = [
   ["site.html", "index.html"],
   ["terminal.css", "terminal.css"],
   ["terminal.js", "terminal.js"],
+  ["fonts/OperatorCode-Regular.ttf", "fonts/OperatorCode-Regular.ttf"],
   ["fonts/OperatorMono-Bold.otf", "fonts/OperatorMono-Bold.otf"],
 ];
 
