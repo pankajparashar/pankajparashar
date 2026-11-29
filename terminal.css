@@ -42,7 +42,7 @@ body {
   background:
     radial-gradient(ellipse at 50% -18%, rgba(151, 97, 49, .13), transparent 43rem),
     var(--bg);
-  font-family: var(--sans);
+  font-family: var(--mono);
   -webkit-font-smoothing: antialiased;
 }
 button, input { font: inherit; }
